@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain>lms.tc.cqupt.edu.cn</domain>
+        <domain>identity.tc.cqupt.edu.cn</domain>
+        <domain>172.20.2.228</domain>
+        <domain>172.24.0.22</domain>
+    </domain-config>
+</network-security-config>

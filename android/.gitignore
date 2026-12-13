@@ -1,0 +1,8 @@
+build/
+libs/*.aar
+.gradle/
+local.properties
+*.jks
+*.p12
+.kotlin/
+__pycache__/

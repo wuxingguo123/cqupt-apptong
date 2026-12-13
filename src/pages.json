@@ -1,0 +1,159 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "功能"
+			}
+		},
+		{
+			"path": "pages/credits/index",
+			"style": {
+				"navigationBarTitleText": "毕业学分",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/schedule/index",
+			"style": {
+				"navigationBarTitleText": "课表",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/homework/index",
+			"style": {
+				"navigationBarTitleText": "作业"
+			}
+		},
+		{
+			"path": "pages/homework/learning",
+			"style": {
+				"navigationBarTitleText": "学在重邮作业",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/profile/index",
+			"style": {
+				"navigationBarTitleText": "个人"
+			}
+		},
+		{
+			"path": "pages/profile/accounts",
+			"style": {
+				"navigationBarTitleText": "个人账号",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/profile/ai",
+			"style": {
+				"navigationBarTitleText": "AI 大模型",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/xiaoyuandian/index",
+			"style": {
+				"navigationBarTitleText": "小源电",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/campus-card/index",
+			"style": {
+				"navigationBarTitleText": "重邮一卡通",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/yuketang/index",
+			"style": {
+				"navigationBarTitleText": "雨课堂助手",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/yuketang/homework",
+			"style": {
+				"navigationBarTitleText": "未完成作业",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/yuketang/assignment",
+			"style": {
+				"navigationBarTitleText": "雨课堂作业",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/vpn/index",
+			"style": {
+				"navigationBarTitleText": "校园 VPN 网页门户",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		// #ifdef APP-PLUS
+		{
+			"path": "pages/vpn/portal",
+			"style": {
+				"navigationBarTitleText": "校园 VPN 网页门户"
+			}
+		},
+		// #endif
+		{
+			"path": "pages/xuezaicqupt/index",
+			"style": {
+				"navigationBarTitleText": "学在重邮",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/zhihuitiyu/index",
+			"style": {
+				"navigationBarTitleText": "智慧体育",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/chaoxing/index",
+			"style": {
+				"navigationBarTitleText": "学习通",
+				"backgroundColor": "#F5F7F5"
+			}
+		},
+		{
+			"path": "pages/chaoxing/web",
+			"style": {
+				"navigationBarTitleText": "学习通"
+			}
+		},
+		{
+			"path": "pages/library/index",
+			"style": {
+				"navigationBarTitleText": "图书馆预约",
+				"backgroundColor": "#F5F7F5"
+			}
+		}
+	],
+	"tabBar": {
+		"color": "#51655E",
+		"selectedColor": "#007567",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "white",
+		"fontSize": "15px",
+		"list": [
+			{ "pagePath": "pages/index/index", "text": "功能" },
+			{ "pagePath": "pages/homework/index", "text": "作业" },
+			{ "pagePath": "pages/profile/index", "text": "个人" }
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "重邮APP通",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	}
+}
