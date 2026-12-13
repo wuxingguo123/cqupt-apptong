@@ -2,12 +2,9 @@
 
 # 重邮APP通
 
-| Android 2.0 下载 | 一卡通功能 | 版本说明 |
-| --- | --- | --- |
-| [HTTP 完整版 APK](https://github.com/wuxingguo123/cqupt-apptong/releases/download/v2.0-http/AppTong-2.0-HTTP.apk) | 含在线登录、余额、流水和水控，仅供本人测试 | [完整版校验值](https://github.com/wuxingguo123/cqupt-apptong/releases/tag/v2.0-http) |
-| [标准版 APK](https://github.com/wuxingguo123/cqupt-apptong/releases/download/v2.0/AppTong-2.0.apk) | 离线账单导入和设备管理 | [标准版校验值](https://github.com/wuxingguo123/cqupt-apptong/releases/tag/v2.0) |
+[直接下载 Android 2.0 APK](https://github.com/wuxingguo123/cqupt-apptong/releases/download/v2.0/AppTong-2.0.apk) · [版本说明与 SHA-256 校验值](https://github.com/wuxingguo123/cqupt-apptong/releases/tag/v2.0)
 
-请在手机浏览器登录有仓库访问权限的 GitHub 账号后下载。两个安装包均要求 Android 8.0 或更高版本，使用相同包名和本机测试证书，会相互覆盖。**完整版包含可提取的网关配置，请勿转发或公开仓库。** 一卡通网关使用 HTTP，未验证真实登录与交易。详见[一卡通说明](#重邮一卡通)。
+适用于 Android 8.0 及以上系统，无需登录 GitHub 即可下载。公开版使用项目测试证书签名，支持一卡通离线账单和设备管理，不含一卡通网关密钥。详见[一卡通说明](#重邮一卡通)。
 
 面向重庆邮电大学学生的非官方 Android 客户端。首页合并课表、考勤、作业和运动进度，也可以查学分、预约图书馆座位、导入一卡通账单和管理充电订单。
 
