@@ -2,6 +2,10 @@
 
 # 重邮APP通
 
+[下载 Android 2.0 安装包（APK）](https://github.com/wuxingguo123/cqupt-apptong/releases/download/v2.0/AppTong-2.0.apk) · [版本说明与校验值](https://github.com/wuxingguo123/cqupt-apptong/releases/tag/v2.0)
+
+请在手机浏览器登录有仓库访问权限的 GitHub 账号后下载。需要 Android 8.0 或更高版本。此安装包使用本机测试证书签名，一卡通仅支持离线账单和设备管理，详见[一卡通说明](#重邮一卡通)。
+
 面向重庆邮电大学学生的非官方 Android 客户端。首页合并课表、考勤、作业和运动进度，也可以查学分、预约图书馆座位、导入一卡通账单和管理充电订单。
 
 当前版本为 **Android 2.0 · Kotlin · Android 8.0+**。应用直接访问各平台，无需部署项目后端。下表按客户端实际请求整理，方便从功能找到接口和源码。接口可用性取决于校园网络、账号权限和平台版本。
